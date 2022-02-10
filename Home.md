@@ -3,6 +3,7 @@
 * [Input](https://github.com/PingpingPapa/Python_Note/wiki/input)
 * [list](https://github.com/PingpingPapa/Python_Note/wiki/list)
 * [f-string](https://github.com/PingpingPapa/Python_Note/wiki/f-string)
+* [Types of Error](https://github.com/PingpingPapa/Python_Note/wiki/Types-of-Error)
 
 # Library
 * [built in function](https://github.com/PingpingPapa/Python_Note/wiki/built-in-function)   
