@@ -11,6 +11,7 @@
 * [math](https://github.com/PingpingPapa/Python_Note/wiki/math)  
 * [itertools](https://github.com/PingpingPapa/Python_Note/wiki/itertools)
   - combinations, permutation
+* [heapq](https://github.com/PingpingPapa/Python_Note/wiki/heapq)
 
 
 # Alhorithms
