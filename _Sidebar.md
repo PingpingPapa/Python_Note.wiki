@@ -7,10 +7,5 @@
 [Algorithm](https://github.com/PingpingPapa/Python_Note/wiki/Algorithms)
 
 
-<summary>Home</summary>
-<div markdown="2">
-
-hello
-</div>
 </div>
 </details>
