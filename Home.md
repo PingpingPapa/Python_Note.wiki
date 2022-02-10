@@ -9,6 +9,7 @@
 * [collections](https://github.com/PingpingPapa/Python_Note/wiki/collections)   
 * [math](https://github.com/PingpingPapa/Python_Note/wiki/math)  
 * [itertools](https://github.com/PingpingPapa/Python_Note/wiki/itertools)
+  - combinations, permutation
 
 
 # Alhorithms
