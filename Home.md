@@ -5,9 +5,10 @@
 * [f-string](https://github.com/PingpingPapa/Python_Note/wiki/f-string)
 
 # Library
-* [built in function](https://github.com/PingpingPapa/Python_Note/wiki/built-in-function)
-* [collections](https://github.com/PingpingPapa/Python_Note/wiki/collections)
-* [math](https://github.com/PingpingPapa/Python_Note/wiki/math)
+* [built in function](https://github.com/PingpingPapa/Python_Note/wiki/built-in-function)   
+* [collections](https://github.com/PingpingPapa/Python_Note/wiki/collections)   
+* [math](https://github.com/PingpingPapa/Python_Note/wiki/math)  
+* [itertools](https://github.com/PingpingPapa/Python_Note/wiki/itertools)
 
 
 # Alhorithms
