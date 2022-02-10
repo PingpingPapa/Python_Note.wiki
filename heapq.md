@@ -43,4 +43,4 @@ def heapsort(iterable):
     for _ in range(len(h)):
         result.append(-heapq.heappop(h))
 
-    return r
+    return result
