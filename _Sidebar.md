@@ -1,33 +1,23 @@
 <details>
-<summary>[Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)</summary>
+<summary>Python Basic</summary>
 <div markdown="1">   
-
-### Python Basic   
-* [Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)   
-
-### Library   
-* [Library](https://github.com/PingpingPapa/Python_Note/wiki/Library)   
-
-### Algorithm   
-* [Algorithm](https://github.com/PingpingPapa/Python_Note/wiki/Algorithms)
-
-
+a
 </div>
 </details>
 
 <details>
-<summary>Home2</summary>
+<summary>Library</summary>
 <div markdown="1">   
 
-### Python Basic   
-* [Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)   
+bc
 
-### Library   
-* [Library](https://github.com/PingpingPapa/Python_Note/wiki/Library)   
-
-### Algorithm   
-* [Algorithm](https://github.com/PingpingPapa/Python_Note/wiki/Algorithms)
+</div>
+</details>
 
 
+<details>
+<summary>Algorithm</summary>
+<div markdown="1">   
+b
 </div>
 </details>
