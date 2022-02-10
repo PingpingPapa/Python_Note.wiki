@@ -12,6 +12,7 @@
 * [itertools](https://github.com/PingpingPapa/Python_Note/wiki/itertools)
   - combinations, permutation
 * [heapq](https://github.com/PingpingPapa/Python_Note/wiki/heapq)
+* [bisect](https://github.com/PingpingPapa/Python_Note/wiki/bisect)
 
 
 # Alhorithms
