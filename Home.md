@@ -1,7 +1,6 @@
 # Python Basic
-[Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)
+[Operations](https://github.com/PingpingPapa/Python_Note/wiki/Operations)
+[Input](https://github.com/PingpingPapa/Python_Note/wiki/input)
 # Library
-[Python Library](https://github.com/PingpingPapa/Python_Note/wiki/Library)
 # Alhorithms
-[Algorithms](https://github.com/PingpingPapa/Python_Note/wiki/Algorithms)   
 [Greedy](https://github.com/PingpingPapa/Python_Note/wiki/Greedy)
