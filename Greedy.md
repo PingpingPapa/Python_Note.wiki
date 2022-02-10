@@ -14,7 +14,7 @@ for c in coin:
     n %= c
 
 print(coin_num)
-
+'''
 ## 관련 알고리즘 
 * <이것이 코딩 테스트다>에서 언급된 Greedy 관련 알고리즘
   - Floyd-Warchall : 최단 경로 
