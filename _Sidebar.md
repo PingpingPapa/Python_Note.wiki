@@ -1,5 +1,5 @@
 <details>
-<summary># Home</summary>
+<summary>[Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)</summary>
 <div markdown="1">   
 
 ### Python Basic   
