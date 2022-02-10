@@ -17,7 +17,7 @@
 
 <details>
 <summary>Home2</summary>
-<div markdown="2">   
+<div markdown="1">   
 
 ### Python Basic   
 * [Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)   
