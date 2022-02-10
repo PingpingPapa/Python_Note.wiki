@@ -1,3 +1,6 @@
+# Home
+[Home](https://github.com/PingpingPapa/Python_Note/wiki)
+
 <details>
 <summary>Python Basic</summary>
 <div markdown="1">   
