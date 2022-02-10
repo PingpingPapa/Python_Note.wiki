@@ -1,10 +1,14 @@
 <details>
 <summary>Home</summary>
 <div markdown="1">
+### Python Basic
+* [Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)   
 
-#[#Python Basic](https://github.com/PingpingPapa/Python_Note/wiki/Python-Basic)   
-#[Library](https://github.com/PingpingPapa/Python_Note/wiki/Library)   
-#[Algorithm](https://github.com/PingpingPapa/Python_Note/wiki/Algorithms)
+### Library   
+* [Library](https://github.com/PingpingPapa/Python_Note/wiki/Library)   
+
+### Algorithm   
+* [Algorithm](https://github.com/PingpingPapa/Python_Note/wiki/Algorithms)
 
 
 </div>
