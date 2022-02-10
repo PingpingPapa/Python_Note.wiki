@@ -4,7 +4,8 @@ import math
 
 print(math.factorial(5))
 # 120
-'''
+'''   
+
 # sqrt
 ```python
 import math
@@ -19,7 +20,7 @@ print(math.gcd(21,14))
 # 7
 '''
 
-# constant numer
+# constant number
 ```python
 import math
 
