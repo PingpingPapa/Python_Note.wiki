@@ -1,5 +1,3 @@
-## Types of Error
-
 1. SyntaxError
     
     문법(Syntax)에 맞지 않는 코드를 썼을 때 발생하는 오류
