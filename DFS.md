@@ -9,6 +9,7 @@ DFS는 Depth-First Search, 깊이를 우선적으로 탐색하는 알고리즘�
 ### 2.1.1 인접 행렬(Adjacency Matrix)
 2차원 배열로 그래프의 연결 관계를 표현
 ![image](https://user-images.githubusercontent.com/96870521/153737402-8cfb15cf-04f1-44f1-a39f-795c6d9e5964.png)
+![image](/img/myImg.png){: width="100%" height="50%"}
 
 Adjacency Matrix는 각 노드 사이의 비용(거리)를 표현한다.
 ###코드
