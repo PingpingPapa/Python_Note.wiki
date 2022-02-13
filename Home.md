@@ -9,8 +9,7 @@
 * [built in function](https://github.com/PingpingPapa/Python_Note/wiki/built-in-function)   
 * [collections](https://github.com/PingpingPapa/Python_Note/wiki/collections)   
 * [math](https://github.com/PingpingPapa/Python_Note/wiki/math)  
-* [itertools](https://github.com/PingpingPapa/Python_Note/wiki/itertools)
-  - combinations, permutation
+* [itertools](https://github.com/PingpingPapa/Python_Note/wiki/itertools) :combinations, permutation
 * [heapq](https://github.com/PingpingPapa/Python_Note/wiki/heapq)
 * [bisect](https://github.com/PingpingPapa/Python_Note/wiki/bisect)
 
