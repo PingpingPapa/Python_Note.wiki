@@ -31,8 +31,7 @@ print(graph)
 ### 2.1.2   
 인접 리스트(Adjacency List): 리스트로 그래프의 연결 관계 표현   
 ![image](https://user-images.githubusercontent.com/96870521/153737402-8cfb15cf-04f1-44f1-a39f-795c6d9e5964.png)
-
-'''python
+```python
 graph = [[] for _ in range(4)]
 
 #각 노드에 정보  추가
