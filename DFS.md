@@ -5,6 +5,26 @@ DFS는 Depth-First Search, 깊이를 우선적으로 탐색하는 알고리즘�
 2. 스택의 최상단 노드에 방문하지 않은 인접 노드가 있으면 그 인접 노드를 스택에 넣고 방문 처리를 한다.   
    방문하지 않은 인접 노드가 업으면 스택에서 최상단 노드를 꺼낸다.   
 3. 2번의 과정을 더 이상 수행할 수 없을 때까지 바복한다.
+
+
+```python
+def dfs(graph, v, visited):
+    visitd[v] = True
+    print(v, end=' ')
+
+    for node in graph[v]:
+        if not visited[node]:
+            dfs(graph, node, visited)
+
+graph = [
+    [],
+    []
+]
+
+visited = [False] * 9
+
+dfs(graph, 1, visited)
+```
 # 2. 그래프의 구조
 ![image](https://user-images.githubusercontent.com/96870521/153737264-e49d8ab5-1fa4-4456-9101-eb26e4fd417e.png)
 
