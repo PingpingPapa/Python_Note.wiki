@@ -24,8 +24,7 @@ graph = [
 
 print(graph)
 ```
-[[INF, 8, INF, 6], [8, INF, 9, INF], [INF, 9, INF, INF], [6, INF, INF, INF]]
 ```
-
+[[INF, 8, INF, 6], [8, INF, 9, INF], [INF, 9, INF, INF], [6, INF, INF, INF]]
 ```
 ###2.1.2 인접 리스트(Adjacency List): 리스트로 그래프의 연결 관계 표현
