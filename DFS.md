@@ -5,6 +5,7 @@ DFS는 Depth-First Search, 깊이를 우선적으로 탐색하는 알고리즘�
 2. 스택의 최상단 노드에 방문하지 않은 인접 노드가 있으면 그 인접 노드를 스택에 넣고 방문 처리를 한다.   
    방문하지 않은 인접 노드가 업으면 스택에서 최상단 노드를 꺼낸다.   
 3. 2번의 과정을 더 이상 수행할 수 없을 때까지 바복한다.
+![image](https://user-images.githubusercontent.com/96870521/153741281-766480c9-6faa-4bc2-af34-afda8f7775e2.png)
 
 
 ```python
