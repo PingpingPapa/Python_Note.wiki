@@ -30,11 +30,24 @@ print(graph)
 ```
 ### 2.1.2   
 인접 리스트(Adjacency List): 리스트로 그래프의 연결 관계 표현   
-![image](https://user-images.githubusercontent.com/96870521/153737896-f9a78e0c-e468-462c-aa5b-6f31411f9254.png)
+![image](https://user-images.githubusercontent.com/96870521/153737402-8cfb15cf-04f1-44f1-a39f-795c6d9e5964.png)
 
 '''python
-graph = [[] for _ in range(5+1)]
+graph = [[] for _ in range(4)]
 
 #각 노드에 정보  추가
-graph[1].append(
-''' 
+graph[0].append((1, 8))
+graph[0].append((3, 6))
+
+graph[1].append((0, 8))
+graph[1].append((2, 9))
+
+graph[2].append((1, 9))
+
+graph[3].append((0, 6))
+
+print(graph)
+``` 
+```
+[[(1,8), (3,6)], [(0,8), (2,9)], [(1,9)], [(0,6)]]
+```
