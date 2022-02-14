@@ -18,3 +18,4 @@
 * [Greedy](https://github.com/PingpingPapa/Python_Note/wiki/Greedy)
 * [DFS](https://github.com/PingpingPapa/Python_Note/wiki/DFS)
 * [BFS](https://github.com/PingpingPapa/Python_Note/wiki/BFS)
+* [Sorting](https://github.com/PingpingPapa/Python_Note/wiki/Sorting)
