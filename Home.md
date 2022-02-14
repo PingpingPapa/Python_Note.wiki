@@ -19,3 +19,4 @@
 * [DFS](https://github.com/PingpingPapa/Python_Note/wiki/DFS)
 * [BFS](https://github.com/PingpingPapa/Python_Note/wiki/BFS)
 * [Sorting](https://github.com/PingpingPapa/Python_Note/wiki/Sorting)
+* [Binary_Search](https://github.com/PingpingPapa/Python_Note/wiki/Binary_Search)
