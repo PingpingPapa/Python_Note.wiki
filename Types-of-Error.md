@@ -13,6 +13,7 @@
 4. AttributeError
     
     속성(attribute) 이름이 잘못됐거나 없는 속성을 가져오려 할 경우
+
     
 5. TypeError
     
