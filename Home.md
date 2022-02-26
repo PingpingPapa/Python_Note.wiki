@@ -5,6 +5,7 @@
 * [f-string](https://github.com/PingpingPapa/Python_Note/wiki/f-string)
 * [Types of Error](https://github.com/PingpingPapa/Python_Note/wiki/Types-of-Error)
 * [Class](https://github.com/PingpingPapa/Python_Note/wiki/Class)
+* [Files](https://github.com/PingpingPapa/Python_Note/wiki/Files)
 
 # Library
 * [built in function](https://github.com/PingpingPapa/Python_Note/wiki/built-in-function)   
