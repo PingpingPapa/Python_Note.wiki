@@ -20,3 +20,13 @@
 list_a = [1, 1, 1, 2, 3, 4, 5, 6]
 print(list_a.index(1))
 ```
+
+# 정렬
+```python
+array.sort(key = lambda x:x[0])
+print(array)
+>>>>> [[30, 'banana'], [50, 'apple'], [400, 'melon']]
+```
+
+# count values
+![image](https://user-images.githubusercontent.com/96870521/156917499-701b7260-7ea6-440a-99c6-f0d8dd949c1c.png)
