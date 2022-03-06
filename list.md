@@ -27,6 +27,10 @@ array.sort(key = lambda x:x[0])
 print(array)
 >>>>> [[30, 'banana'], [50, 'apple'], [400, 'melon']]
 ```
+```python
+#기준이 여러 개일 경우
+lst.sort(key = lambda x: (-x[1], x[2], -x[3], x[0]))
+```
 
 # count values
 ![image](https://user-images.githubusercontent.com/96870521/156917499-701b7260-7ea6-440a-99c6-f0d8dd949c1c.png)
