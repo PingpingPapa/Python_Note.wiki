@@ -27,3 +27,9 @@
         gt는 great than으로 >를,
         
         ge는 great or equal로 >=를 의미합니다.
+
+
+n1 == n3호출 n1.__eq__;
+n3 == n1호출 n3.__eq__;
+n1 != n3호출 n1.__ne__;
+n3 != n1전화 n3.__ne__.
